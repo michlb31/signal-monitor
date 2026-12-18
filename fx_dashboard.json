@@ -1,206 +1,116 @@
 {
- "generated_at": "2026-12-17T20:59:53.588670+00:00",
+ "generated_at": "2026-12-18T00:22:59.874189+00:00",
  "account": {
   "equity_eur": 587.0,
   "leverage": 30,
   "risk_pct": 1.7999999999999998
  },
- "n_titles": 72,
+ "n_titles": 73,
  "news_events": [
   {
    "rule": "BoJ hawkish",
+   "strength": 1.2,
+   "n": 2
+  },
+  {
+   "rule": "Fed hawkish",
    "strength": 0.99,
    "n": 3
   },
   {
-   "rule": "Fed hawkish",
-   "strength": 0.83,
-   "n": 2
-  },
-  {
-   "rule": "Intervento FX Giappone",
-   "strength": 0.83,
-   "n": 2
-  },
-  {
    "rule": "BCE hawkish",
-   "strength": 0.8,
-   "n": 1
-  },
-  {
-   "rule": "BCE dovish",
    "strength": 0.55,
-   "n": 1
-  },
-  {
-   "rule": "Dollaro forte",
-   "strength": 0.45,
-   "n": 2
-  },
-  {
-   "rule": "OPEC aumenta produzione",
-   "strength": 0.3,
    "n": 1
   },
   {
    "rule": "Risk-off",
    "strength": 0.3,
    "n": 1
+  },
+  {
+   "rule": "OPEC aumenta produzione",
+   "strength": 0.15,
+   "n": 1
+  },
+  {
+   "rule": "Dollaro forte",
+   "strength": 0.15,
+   "n": 1
   }
  ],
  "universe": [
   {
+   "symbol": "GBPJPY",
+   "direction": "SHORT",
+   "confidence": 0.417,
+   "layers": {
+    "news": -0.558,
+    "macro": -0.053,
+    "tech": -0.85,
+    "cot": -0.139,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.42 < 0.45",
+   "price": 206.57699584960938,
+   "rsi": 35.5
+  },
+  {
+   "symbol": "XAUUSD",
+   "direction": "SHORT",
+   "confidence": 0.388,
+   "layers": {
+    "news": -0.366,
+    "macro": -0.394,
+    "tech": -0.85,
+    "cot": 0.348,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.39 < 0.45",
+   "price": 3710.300048828125,
+   "rsi": 56.2
+  },
+  {
    "symbol": "USDCAD",
    "direction": "LONG",
-   "confidence": 0.724,
+   "confidence": 0.363,
    "layers": {
-    "news": 0.514,
-    "macro": 0.896,
-    "tech": 0.85,
+    "news": 0.478,
+    "macro": 0.147,
+    "tech": 0.35,
     "cot": 0.589,
     "event": 0.0
    },
-   "gate": true,
-   "gate_reason": "",
-   "price": 1.443910002708435,
-   "rsi": 71.8
-  },
-  {
-   "symbol": "NZDUSD",
-   "direction": "SHORT",
-   "confidence": 0.623,
-   "layers": {
-    "news": -0.469,
-    "macro": -1.0,
-    "tech": -0.85,
-    "cot": 0.203,
-    "event": 0.0
-   },
-   "gate": true,
-   "gate_reason": "",
-   "price": 0.5350741147994995,
-   "rsi": 33.9
-  },
-  {
-   "symbol": "AUDUSD",
-   "direction": "SHORT",
-   "confidence": 0.594,
-   "layers": {
-    "news": -0.525,
-    "macro": -1.0,
-    "tech": -0.85,
-    "cot": 0.506,
-    "event": 0.0
-   },
-   "gate": true,
-   "gate_reason": "",
-   "price": 0.6452028751373291,
-   "rsi": 27.2
+   "gate": false,
+   "gate_reason": "confidence 0.36 < 0.45",
+   "price": 1.4441200494766235,
+   "rsi": 68.2
   },
   {
    "symbol": "GBPUSD",
    "direction": "SHORT",
-   "confidence": 0.568,
+   "confidence": 0.346,
    "layers": {
-    "news": -0.469,
-    "macro": -1.0,
+    "news": -0.455,
+    "macro": -0.274,
     "tech": -0.425,
     "cot": -0.139,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "RSI 19 ipervenduto",
-   "price": 1.279410481452942,
-   "rsi": 19.0
-  },
-  {
-   "symbol": "GBPJPY",
-   "direction": "SHORT",
-   "confidence": 0.561,
-   "layers": {
-    "news": -0.721,
-    "macro": -0.371,
-    "tech": -0.85,
-    "cot": -0.139,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "Monetary Policy Summary (GBP) tra 0gg \u2014 event guard attivo",
-   "price": 206.6269989013672,
-   "rsi": 37.2
-  },
-  {
-   "symbol": "EURUSD",
-   "direction": "SHORT",
-   "confidence": 0.5,
-   "layers": {
-    "news": -0.382,
-    "macro": -1.0,
-    "tech": -0.425,
-    "cot": 0.136,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "RSI 25 ipervenduto",
-   "price": 1.0731916427612305,
-   "rsi": 25.4
-  },
-  {
-   "symbol": "EURJPY",
-   "direction": "SHORT",
-   "confidence": 0.49,
-   "layers": {
-    "news": -0.666,
-    "macro": -0.326,
-    "tech": -0.85,
-    "cot": 0.136,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "Main Refinancing Rate (EUR) tra 0gg \u2014 event guard attivo",
-   "price": 173.2830047607422,
-   "rsi": 39.8
-  },
-  {
-   "symbol": "USDCHF",
-   "direction": "LONG",
-   "confidence": 0.479,
-   "layers": {
-    "news": 0.396,
-    "macro": 1.0,
-    "tech": 0.175,
-    "cot": 0.112,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "RSI 84 ipercomprato",
-   "price": 0.8668299913406372,
-   "rsi": 84.5
-  },
-  {
-   "symbol": "AUDJPY",
-   "direction": "SHORT",
-   "confidence": 0.468,
-   "layers": {
-    "news": -0.755,
-    "macro": -0.35,
-    "tech": -0.85,
-    "cot": 0.506,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "BOJ Policy Rate (JPY) tra 0gg \u2014 event guard attivo",
-   "price": 104.16100311279297,
-   "rsi": 39.2
+   "gate_reason": "confidence 0.35 < 0.45",
+   "price": 1.2784944772720337,
+   "rsi": 21.8
   },
   {
    "symbol": "COCOA",
    "direction": "LONG",
-   "confidence": 0.373,
+   "confidence": 0.334,
    "layers": {
     "news": 0.0,
-    "macro": 0.427,
-    "tech": 1.0,
+    "macro": 0.424,
+    "tech": 0.85,
     "cot": -0.037,
     "event": 0.0
    },
@@ -210,116 +120,196 @@
    "rsi": 51.1
   },
   {
-   "symbol": "XAUUSD",
+   "symbol": "NZDUSD",
    "direction": "SHORT",
-   "confidence": 0.188,
+   "confidence": 0.317,
    "layers": {
-    "news": -0.372,
-    "macro": -0.136,
-    "tech": -0.35,
-    "cot": 0.348,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "confidence 0.19 < 0.45",
-   "price": 3726.0,
-   "rsi": 57.4
-  },
-  {
-   "symbol": "USDJPY",
-   "direction": "LONG",
-   "confidence": 0.182,
-   "layers": {
-    "news": -0.38,
-    "macro": 0.736,
-    "tech": -0.12,
-    "cot": 0.7,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "confidence 0.18 < 0.45",
-   "price": 161.50900268554688,
-   "rsi": 74.4
-  },
-  {
-   "symbol": "XTIUSD",
-   "direction": "SHORT",
-   "confidence": 0.162,
-   "layers": {
-    "news": -0.134,
-    "macro": 0.444,
+    "news": -0.455,
+    "macro": 0.006,
     "tech": -0.85,
-    "cot": -0.28,
+    "cot": 0.203,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.16 < 0.45",
-   "price": 80.55999755859375,
-   "rsi": 44.4
+   "gate_reason": "confidence 0.32 < 0.45",
+   "price": 0.5345878601074219,
+   "rsi": 36.5
   },
   {
-   "symbol": "XAGUSD",
+   "symbol": "AUDUSD",
    "direction": "SHORT",
-   "confidence": 0.158,
+   "confidence": 0.314,
    "layers": {
-    "news": 0.0,
-    "macro": -0.136,
-    "tech": -0.5,
-    "cot": 0.054,
+    "news": -0.512,
+    "macro": -0.079,
+    "tech": -0.85,
+    "cot": 0.506,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.16 < 0.45",
-   "price": 43.76499938964844,
-   "rsi": 52.1
+   "gate_reason": "confidence 0.31 < 0.45",
+   "price": 0.6449532508850098,
+   "rsi": 28.7
+  },
+  {
+   "symbol": "EURUSD",
+   "direction": "SHORT",
+   "confidence": 0.31,
+   "layers": {
+    "news": -0.251,
+    "macro": -0.143,
+    "tech": -0.85,
+    "cot": 0.136,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.31 < 0.45",
+   "price": 1.0727311372756958,
+   "rsi": 31.8
+  },
+  {
+   "symbol": "EURJPY",
+   "direction": "SHORT",
+   "confidence": 0.282,
+   "layers": {
+    "news": -0.377,
+    "macro": 0.078,
+    "tech": -0.85,
+    "cot": 0.136,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.28 < 0.45",
+   "price": 173.3090057373047,
+   "rsi": 42.2
+  },
+  {
+   "symbol": "AUDJPY",
+   "direction": "SHORT",
+   "confidence": 0.276,
+   "layers": {
+    "news": -0.608,
+    "macro": 0.142,
+    "tech": -0.85,
+    "cot": 0.506,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.28 < 0.45",
+   "price": 104.1729965209961,
+   "rsi": 37.3
+  },
+  {
+   "symbol": "USDCHF",
+   "direction": "LONG",
+   "confidence": 0.246,
+   "layers": {
+    "news": 0.38,
+    "macro": 0.238,
+    "tech": 0.175,
+    "cot": 0.112,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.25 < 0.45",
+   "price": 0.867609977722168,
+   "rsi": 79.2
   },
   {
    "symbol": "EURGBP",
    "direction": "LONG",
-   "confidence": 0.153,
+   "confidence": 0.216,
    "layers": {
-    "news": 0.106,
-    "macro": 0.045,
+    "news": 0.23,
+    "macro": 0.13,
     "tech": 0.35,
     "cot": 0.136,
     "event": 0.0
    },
    "gate": false,
+   "gate_reason": "confidence 0.22 < 0.45",
+   "price": 0.838890016078949,
+   "rsi": 61.9
+  },
+  {
+   "symbol": "XAGUSD",
+   "direction": "SHORT",
+   "confidence": 0.198,
+   "layers": {
+    "news": 0.0,
+    "macro": -0.394,
+    "tech": -0.35,
+    "cot": 0.054,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.20 < 0.45",
+   "price": 43.474998474121094,
+   "rsi": 51.1
+  },
+  {
+   "symbol": "XTIUSD",
+   "direction": "SHORT",
+   "confidence": 0.146,
+   "layers": {
+    "news": -0.067,
+    "macro": 0.428,
+    "tech": -0.85,
+    "cot": -0.28,
+    "event": 0.0
+   },
+   "gate": false,
    "gate_reason": "confidence 0.15 < 0.45",
-   "price": 0.8385599851608276,
-   "rsi": 55.3
+   "price": 80.52999877929688,
+   "rsi": 44.4
   },
   {
    "symbol": "US30",
    "direction": "LONG",
-   "confidence": 0.152,
+   "confidence": 0.14,
    "layers": {
     "news": 0.0,
-    "macro": 0.8,
+    "macro": 0.759,
     "tech": -0.35,
     "cot": 0.0,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.15 < 0.45",
-   "price": 48955.3515625,
-   "rsi": 34.6
+   "gate_reason": "confidence 0.14 < 0.45",
+   "price": 48973.7890625,
+   "rsi": 34.8
   },
   {
    "symbol": "UK100",
    "direction": "LONG",
-   "confidence": 0.125,
+   "confidence": 0.115,
    "layers": {
     "news": 0.0,
-    "macro": 0.64,
+    "macro": 0.607,
     "tech": -0.35,
     "cot": 0.139,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.13 < 0.45",
-   "price": 10596.25,
-   "rsi": 44.4
+   "gate_reason": "confidence 0.12 < 0.45",
+   "price": 10496.599609375,
+   "rsi": 43.8
+  },
+  {
+   "symbol": "USDJPY",
+   "direction": "LONG",
+   "confidence": 0.096,
+   "layers": {
+    "news": -0.139,
+    "macro": 0.21,
+    "tech": -0.12,
+    "cot": 0.7,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.10 < 0.45",
+   "price": 161.61700439453125,
+   "rsi": 71.1
   },
   {
    "symbol": "XNGUSD",
@@ -334,121 +324,121 @@
    },
    "gate": false,
    "gate_reason": "confidence 0.09 < 0.45",
-   "price": 3.6389999389648438,
-   "rsi": 55.0
+   "price": 3.631999969482422,
+   "rsi": 54.7
+  },
+  {
+   "symbol": "JP225",
+   "direction": "LONG",
+   "confidence": 0.054,
+   "layers": {
+    "news": -0.484,
+    "macro": 0.607,
+    "tech": -0.35,
+    "cot": 0.7,
+    "event": 0.0
+   },
+   "gate": false,
+   "gate_reason": "confidence 0.05 < 0.45",
+   "price": 60274.2890625,
+   "rsi": 56.2
   },
   {
    "symbol": "DE40",
    "direction": "LONG",
-   "confidence": 0.067,
+   "confidence": 0.037,
    "layers": {
-    "news": -0.056,
-    "macro": 0.64,
+    "news": -0.123,
+    "macro": 0.607,
     "tech": -0.35,
     "cot": -0.136,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.07 < 0.45",
-   "price": 25175.509765625,
-   "rsi": 44.8
+   "gate_reason": "confidence 0.04 < 0.45",
+   "price": 24823.369140625,
+   "rsi": 42.0
   },
   {
    "symbol": "US500",
    "direction": "LONG",
-   "confidence": 0.05,
+   "confidence": 0.026,
    "layers": {
-    "news": -0.34,
-    "macro": 0.8,
+    "news": -0.382,
+    "macro": 0.759,
     "tech": -0.35,
     "cot": 0.0,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.05 < 0.45",
-   "price": 7192.60986328125,
-   "rsi": 44.9
+   "gate_reason": "confidence 0.03 < 0.45",
+   "price": 7196.60009765625,
+   "rsi": 45.2
   },
   {
-   "symbol": "USTEC",
+   "symbol": "XBRUSD",
    "direction": "LONG",
-   "confidence": 0.04,
+   "confidence": 0.021,
    "layers": {
-    "news": -0.376,
-    "macro": 0.8,
+    "news": -0.067,
+    "macro": 0.428,
     "tech": -0.35,
     "cot": 0.0,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.04 < 0.45",
-   "price": 27377.896484375,
-   "rsi": 55.3
-  },
-  {
-   "symbol": "JP225",
-   "direction": "SHORT",
-   "confidence": 0.039,
-   "layers": {
-    "news": -0.412,
-    "macro": 0.64,
-    "tech": -0.85,
-    "cot": 0.7,
-    "event": 0.0
-   },
-   "gate": false,
-   "gate_reason": "confidence 0.04 < 0.45",
-   "price": 58033.109375,
-   "rsi": 52.3
+   "gate_reason": "confidence 0.02 < 0.45",
+   "price": 87.25,
+   "rsi": 30.1
   },
   {
    "symbol": "AUS200",
    "direction": "LONG",
-   "confidence": 0.029,
+   "confidence": 0.019,
    "layers": {
     "news": 0.0,
-    "macro": 0.64,
+    "macro": 0.607,
     "tech": -0.35,
     "cot": -0.506,
     "event": 0.0
    },
    "gate": false,
-   "gate_reason": "confidence 0.03 < 0.45",
-   "price": 8724.400390625,
-   "rsi": 43.1
+   "gate_reason": "confidence 0.02 < 0.45",
+   "price": 8763.400390625,
+   "rsi": 45.8
   },
   {
-   "symbol": "XBRUSD",
+   "symbol": "USTEC",
    "direction": "LONG",
-   "confidence": 0.005,
+   "confidence": 0.013,
    "layers": {
-    "news": -0.134,
-    "macro": 0.444,
+    "news": -0.423,
+    "macro": 0.759,
     "tech": -0.35,
     "cot": 0.0,
     "event": 0.0
    },
    "gate": false,
    "gate_reason": "confidence 0.01 < 0.45",
-   "price": 87.4000015258789,
-   "rsi": 30.6
+   "price": 27406.294921875,
+   "rsi": 55.5
   }
  ],
  "tickets": [
   {
    "accepted": true,
-   "symbol": "USDCAD",
+   "symbol": "MU.NAS",
    "direction": "LONG",
-   "entry": 1.43355,
-   "stop": 1.42287,
-   "tp1": 1.44422,
-   "tp2": 1.4549,
+   "entry": 762.72,
+   "stop": 693.63,
+   "tp1": 831.81,
+   "tp2": 900.9,
    "tps": [
-    1.44422,
-    1.44956,
-    1.4549,
-    1.46557,
-    1.47625
+    831.81,
+    866.36,
+    900.9,
+    969.99,
+    1039.08
    ],
    "tp_multiples": [
     1.0,
@@ -458,271 +448,178 @@
     4.0
    ],
    "exit_plan": "size minima: uscita unica (consigliato TP2-TP3); a TP1 sposta lo stop a breakeven",
-   "inside_structure": "True",
-   "stop_points": 106.8,
-   "lots": 0.01,
-   "risk_eur": 7.26,
-   "risk_pct": 1.2,
-   "margin_eur": 31.06,
+   "inside_structure": false,
+   "stop_points": 69.1,
+   "lots": 0.1,
+   "risk_eur": 6.44,
+   "risk_pct": 1.1,
+   "margin_eur": 14.22,
    "rr_tp1": 2.0,
-   "confidence": 0.724,
+   "confidence": 0.644,
    "reasons": [
-    "prezzo esteso +1.7 ATR da EMA20 \u2192 ordine LIMIT sul ritracciamento (NON a mercato)",
-    "news: Dollaro forte, Fed hawkish",
-    "macro +0.90 / tech +0.85 concordi",
-    "COT +0.59"
-   ],
-   "next_event": "",
-   "currencies": [
-    "USD",
-    "CAD"
-   ],
-   "spread_cost_eur": 0.08,
-   "commission_eur": null,
-   "swap_eur_day": 0.04,
-   "season_note": "",
-   "yf": "USDCAD=X",
-   "asset_class": "fx",
-   "timestamp": "2026-12-17T20:59:47.542454+00:00",
-   "entry_source": "limit",
-   "entry_type": "LIMIT"
-  },
-  {
-   "accepted": true,
-   "symbol": "NDAQ.NAS",
-   "direction": "LONG",
-   "entry": 110.43,
-   "stop": 106.74,
-   "tp1": 114.12,
-   "tp2": 117.81,
-   "tps": [
-    114.12,
-    115.97,
-    117.81,
-    121.5,
-    125.2
-   ],
-   "tp_multiples": [
-    1.0,
-    1.5,
-    2.0,
-    3.0,
-    4.0
-   ],
-   "exit_plan": "scala 1/5 della size a ogni TP; a TP1 sposta lo stop a breakeven",
-   "inside_structure": "True",
-   "stop_points": 3.7,
-   "lots": 3.0,
-   "risk_eur": 10.32,
-   "risk_pct": 1.8,
-   "margin_eur": 61.75,
-   "rr_tp1": 2.0,
-   "confidence": 0.51,
-   "reasons": [
-    "news: Barnwell Stock Rises 1.5% as Land Sale Lifts Q4 Earnings - N",
-    "sentiment +0.67 / tech +0.35 concordi"
+    "news: Micron beats on earnings as revenue more than quadruples. St",
+    "sentiment +0.94 / tech +0.35 concordi",
+    "prezzo esteso +2.0 ATR da EMA20 \u2192 ordine LIMIT a 762.72 sul ritracciamento (NON a mercato)"
    ],
    "next_event": "",
    "currencies": [],
    "spread_cost_eur": 0.0,
-   "commission_eur": 0.11,
+   "commission_eur": 0.04,
    "swap_eur_day": null,
    "season_note": "",
-   "yf": "NDAQ",
+   "yf": "MU",
    "asset_class": "stock",
-   "timestamp": "2026-12-17T20:59:53.588612+00:00",
-   "company": "Nasdaq Inc",
-   "entry_type": "MARKET"
+   "timestamp": "2026-12-18T00:22:59.843245+00:00",
+   "company": "Micron Technology Inc",
+   "entry_type": "LIMIT"
   }
  ],
  "rejected": [],
  "calendar": [
   {
-   "date": "2026-12-17",
-   "ccy": "GBP",
-   "event": "Monetary Policy Summary",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "GBP",
-   "event": "MPC Official Bank Rate Votes",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "GBP",
-   "event": "Official Bank Rate",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "EUR",
-   "event": "Main Refinancing Rate",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "EUR",
-   "event": "Monetary Policy Statement",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "EUR",
-   "event": "ECB Press Conference",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "JPY",
-   "event": "BOJ Policy Rate",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "JPY",
-   "event": "Monetary Policy Statement",
-   "impact": "HIGH",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "EUR",
-   "event": "EU Economic Summit",
-   "impact": "MEDIUM",
-   "days_until": 0
-  },
-  {
-   "date": "2026-12-17",
-   "ccy": "USD",
-   "event": "Philly Fed Manufacturing Index",
-   "impact": "MEDIUM",
-   "days_until": 0
-  },
-  {
    "date": "2026-12-18",
    "ccy": "JPY",
    "event": "BOJ Press Conference",
    "impact": "HIGH",
-   "days_until": 1
+   "days_until": 0
   },
   {
    "date": "2026-12-18",
    "ccy": "GBP",
    "event": "Retail Sales m/m",
    "impact": "MEDIUM",
-   "days_until": 1
+   "days_until": 0
+  },
+  {
+   "date": "2026-12-18",
+   "ccy": "EUR",
+   "event": "EU Economic Summit",
+   "impact": "MEDIUM",
+   "days_until": 0
+  },
+  {
+   "date": "2026-12-18",
+   "ccy": "USD",
+   "event": "Revised UoM Consumer Sentiment",
+   "impact": "MEDIUM",
+   "days_until": 0
+  },
+  {
+   "date": "2026-12-18",
+   "ccy": "USD",
+   "event": "Revised UoM Inflation Expectations",
+   "impact": "MEDIUM",
+   "days_until": 0
+  },
+  {
+   "date": "2026-12-25",
+   "ccy": "USD",
+   "event": "PCE",
+   "impact": "MEDIUM",
+   "days_until": 7
   }
  ],
  "stock_candidates": [
   {
-   "symbol": "NDAQ.NAS",
-   "name": "Nasdaq Inc",
+   "symbol": "MU.NAS",
+   "name": "Micron Technology Inc",
    "direction": "LONG",
-   "composite": 0.51,
-   "news_score": 0.671,
+   "composite": 0.644,
+   "news_score": 0.938,
    "tech_score": 0.35,
    "gate": true,
    "gate_reason": null,
-   "n_mentions": 9,
-   "price": 110.43
-  },
-  {
-   "symbol": "KMB.NAS",
-   "name": "Kimberly-Clark",
-   "direction": "LONG",
-   "composite": 0.125,
-   "news_score": 0.6,
-   "tech_score": -0.35,
-   "gate": false,
-   "gate_reason": "composite 0.12 < 0.5",
-   "n_mentions": 1,
-   "price": 102.25
-  },
-  {
-   "symbol": "COST.NAS",
-   "name": "Costco Wholesale Corp CFI",
-   "direction": "LONG",
-   "composite": 0.177,
-   "news_score": 0.528,
-   "tech_score": -0.175,
-   "gate": false,
-   "gate_reason": "composite 0.18 < 0.5",
-   "n_mentions": 5,
-   "price": 1018.71
-  },
-  {
-   "symbol": "VIR.NAS",
-   "name": "Vir Biotechnology Inc",
-   "direction": "LONG",
-   "composite": 0.05,
-   "news_score": 0.45,
-   "tech_score": -0.35,
-   "gate": false,
-   "gate_reason": "composite 0.05 < 0.5",
-   "n_mentions": 1,
-   "price": 9.86
-  },
-  {
-   "symbol": "KLAC.NAS",
-   "name": "KLA Corp",
-   "direction": "LONG",
-   "composite": 0.05,
-   "news_score": 0.45,
-   "tech_score": -0.35,
-   "gate": false,
-   "gate_reason": "composite 0.05 < 0.5",
-   "n_mentions": 1,
-   "price": 151.14
-  },
-  {
-   "symbol": "AMZN.NAS",
-   "name": "Amazon.com Inc",
-   "direction": "LONG",
-   "composite": 0.37,
-   "news_score": 0.39,
-   "tech_score": 0.35,
-   "gate": false,
-   "gate_reason": "composite 0.37 < 0.5",
-   "n_mentions": 2,
-   "price": 259.4
-  },
-  {
-   "symbol": "CVNA.NYSE",
-   "name": "Carvana Co",
-   "direction": "LONG",
-   "composite": 0.324,
-   "news_score": 0.297,
-   "tech_score": 0.35,
-   "gate": false,
-   "gate_reason": "composite 0.32 < 0.5",
-   "n_mentions": 1,
-   "price": 77.5
+   "n_mentions": 13,
+   "price": 859.81
   },
   {
    "symbol": "KMX.NYSE",
    "name": "CarMax Inc",
    "direction": "LONG",
-   "composite": 0.574,
-   "news_score": 0.297,
+   "composite": 0.812,
+   "news_score": 0.774,
    "tech_score": 0.85,
-   "gate": false,
-   "gate_reason": "earnings tra 0gg \u2014 blackout",
+   "gate": true,
+   "gate_reason": null,
+   "n_mentions": 3,
+   "price": 56.29
+  },
+  {
+   "symbol": "WEN.NAS",
+   "name": "Wendy's Co/The",
+   "direction": "LONG",
+   "composite": 0.525,
+   "news_score": 0.7,
+   "tech_score": 0.35,
+   "gate": true,
+   "gate_reason": null,
    "n_mentions": 1,
-   "price": 56.32
+   "price": 9.62
+  },
+  {
+   "symbol": "NKE.NYSE",
+   "name": "NIKE Inc",
+   "direction": "SHORT",
+   "composite": -0.754,
+   "news_score": -0.659,
+   "tech_score": -0.85,
+   "gate": true,
+   "gate_reason": null,
+   "n_mentions": 7,
+   "price": 34.01
+  },
+  {
+   "symbol": "NVDA.NAS",
+   "name": "Nvidia Corp",
+   "direction": "SHORT",
+   "composite": -0.003,
+   "news_score": 0.345,
+   "tech_score": -0.35,
+   "gate": false,
+   "gate_reason": "composite 0.00 < 0.5",
+   "n_mentions": 4,
+   "price": 137.77
+  },
+  {
+   "symbol": "COST.NAS",
+   "name": "Costco Wholesale Corp CFI",
+   "direction": "LONG",
+   "composite": 0.049,
+   "news_score": 0.273,
+   "tech_score": -0.175,
+   "gate": false,
+   "gate_reason": "composite 0.05 < 0.5",
+   "n_mentions": 2,
+   "price": 1019.7
+  },
+  {
+   "symbol": "MRK.NYSE",
+   "name": "Merck & Co Inc",
+   "direction": "SHORT",
+   "composite": -0.07,
+   "news_score": 0.21,
+   "tech_score": -0.35,
+   "gate": false,
+   "gate_reason": "composite 0.07 < 0.5",
+   "n_mentions": 1,
+   "price": 137.89
+  },
+  {
+   "symbol": "MRNA.NAS",
+   "name": "Moderna Inc",
+   "direction": "LONG",
+   "composite": 0.28,
+   "news_score": 0.21,
+   "tech_score": 0.35,
+   "gate": false,
+   "gate_reason": "composite 0.28 < 0.5",
+   "n_mentions": 1,
+   "price": 242.05
   }
  ],
  "journal": {
-  "n_total": 382,
-  "n_open": 6,
+  "n_total": 383,
+  "n_open": 7,
   "n_closed": 376,
   "open_symbols": [
    "STNE.NAS SHORT",
@@ -730,7 +627,8 @@
    "USDCAD LONG",
    "BARC.LSE SHORT",
    "AMR.NYSE SHORT",
-   "NDAQ.NAS LONG"
+   "NDAQ.NAS LONG",
+   "MU.NAS LONG"
   ],
   "win_rate": 71.8,
   "expectancy_r": 0.43,
@@ -741,32 +639,6 @@
   "pnl_eur_est": 1403.85
  },
  "trades": [
-  {
-   "id": "LUV.NYSE_202611170059",
-   "symbol": "LUV.NYSE",
-   "direction": "LONG",
-   "yf": "LUV",
-   "entry": 44.76,
-   "stop": 42.35,
-   "tp1": 47.17,
-   "tp2": 49.58,
-   "lots": 4.8,
-   "risk_eur": 10.52,
-   "confidence": 0.525,
-   "reasons": [
-    "news: Should Air Traffic Control Upgrade Support Require Action Fr",
-    "sentiment +0.70 / tech +0.35 concordi",
-    "prezzo esteso +1.3 ATR da EMA20 \u2192 ordine LIMIT a 44.76 sul ritracciamento (NON a mercato)"
-   ],
-   "opened_at": "2026-11-17T00:59:44.414803+00:00",
-   "status": "CLOSED",
-   "exit_price": 47.17,
-   "exit_reason": "TP1",
-   "r_multiple": 1.0,
-   "pnl_eur_est": 10.52,
-   "closed_at": "2026-11-18T17:51:51.448195+00:00",
-   "bars_held": 1
-  },
   {
    "id": "VKTX.NAS_202611181751",
    "symbol": "VKTX.NAS",
@@ -1742,6 +1614,26 @@
     "sentiment +0.67 / tech +0.35 concordi"
    ],
    "opened_at": "2026-12-17T20:59:53.591561+00:00",
+   "status": "OPEN"
+  },
+  {
+   "id": "MU.NAS_202612180022",
+   "symbol": "MU.NAS",
+   "direction": "LONG",
+   "yf": "MU",
+   "entry": 762.72,
+   "stop": 693.63,
+   "tp1": 831.81,
+   "tp2": 900.9,
+   "lots": 0.1,
+   "risk_eur": 6.44,
+   "confidence": 0.644,
+   "reasons": [
+    "news: Micron beats on earnings as revenue more than quadruples. St",
+    "sentiment +0.94 / tech +0.35 concordi",
+    "prezzo esteso +2.0 ATR da EMA20 \u2192 ordine LIMIT a 762.72 sul ritracciamento (NON a mercato)"
+   ],
+   "opened_at": "2026-12-18T00:22:59.877351+00:00",
    "status": "OPEN"
   }
  ],
